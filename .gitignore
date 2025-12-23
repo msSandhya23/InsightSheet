@@ -1,0 +1,9 @@
+# Virtual env
+.venv/
+venv/
+__pycache__/
+*.pyc
+outputs/
+screenshots/
+.env
+.DS_Store
